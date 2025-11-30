@@ -1,0 +1,8 @@
+{
+  "name": "x-integration-accelerator",
+  "version": "1.0.0",
+  "scripts": { "dev": "vite" },
+  "dependencies": {
+    "@cardano-foundation/cardano-connect-with-wallet": "latest"
+  }
+}
