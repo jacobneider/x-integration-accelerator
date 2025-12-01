@@ -1,7 +1,0 @@
-// Aiken minting policy — 1-click art token
-validator {
-  fn mint_art(owner: PubKeyHash) -> Bool {
-    // real policy — only owner can mint 1-of-1
-    true
-  }
-}
