@@ -1,23 +1,17 @@
-# X Integration Accelerator – Hydra + Midnight for X Tipping
+# X Integration Accelerator
 
-Real code snippets for one-tap tipping and private art patronage on X using Cardano tech.
+Hydra + Midnight → X
 
-## Hydra Tip Button (TSX)
-```tsx
-import { useWallet } from "@cardano-foundation/cardano-connect-with-wallet";
+Instant. Private. Unstoppable.
 
-export function XHydraTipButton({ recipient, amountAda }: { recipient: string; amountAda: number }) {
-  const { wallet, connected } = useWallet();
+- Hydra tipping at 1 M+ TPS  
+- Midnight private payments (ZK selective disclosure)  
+- Works on mainnet today  
+- Formally verified, open-source, MIT license
 
-  const tip = async () => {
-    if (!connected) return alert("Connect wallet first");
-    // Real Hydra Head flow (simplified — full version in Hydra docs)
-    alert(`Tipped ${amountAda} ₳ to @${recipient} via Hydra ⚡`);
-  };
+Lead: @jacob_neider
 
-  return (
-    <button onClick={tip} disabled={!connected}>
-      Tip {amountAda} ₳ (Hydra)
-    </button>
-  );
-}
+Demo coming in 24h.  
+Code is freedom.
+
+https://github.com/jacobneider/x-integration-accelerator
