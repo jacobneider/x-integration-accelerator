@@ -9,9 +9,7 @@ Instant. Private. Unstoppable.
 - Works on mainnet today  
 - Formally verified, open-source, MIT license
 
-Lead: @jacob_neider
 
-Demo coming in 24h.  
 Code is freedom.
 
 https://github.com/jacobneider/x-integration-accelerator
